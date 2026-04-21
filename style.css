@@ -1,0 +1,140 @@
+/* Reset Dasar */
+* {html {
+    scroll-behavior: smooth;
+}
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* Navigasi */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: #325a8d;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+/* Hero Section */
+header {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #fff;
+}
+
+/* Projects Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 50px 10%;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+}img {
+    max-width: 100%; /* Gambar tidak akan melebihi lebar wadahnya */
+    height: auto;    /* Menjaga proporsi agar tidak gepeng */
+}/* Efek saat kursor di atas kartu proyek */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px); /* Kartu naik sedikit */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border: 1px solid #007bff; /* Garis biru tipis */
+}
+
+/* Mempercantik Tombol Kontak */
+.btn-kontak {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn-kontak:hover {
+    background-color: #0056b3;
+}.social-links {
+    margin-top: 20px;
+}
+.social-links a {
+    font-size: 24px;
+    margin: 0 10px;
+    color: #333;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    color: #007bff; /* Berubah jadi biru saat disentuh kursor */
+}.cursor {
+    font-weight: bold;
+    color: #007bff;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}.contact-icons a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.contact-icons a:hover {
+    transform: scale(1.3); /* Membesar 30% saat kursor di atasnya */
+}/* Menambahkan transisi agar gerakan mulus */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek saat kursor menempel */
+.card:hover {
+  transform: translateY(-10px); /* Kartu sedikit naik ke atas */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Bayangan jadi lebih tebal */
+  cursor: pointer;
+}#proyek-ps {
+    cursor: pointer; /* Mengubah kursor jadi bentuk tangan saat menyentuh kartu */
+    transition: 0.3s;
+}
+
+#proyek-ps:active {
+    transform: scale(0.95); /* Memberikan efek sedikit 'tertekan' saat diklik */
+}.card:hover {
+  transform: scale(1.05); /* Memperbesar sedikit */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* Bayangan lebih dalam */
+  transition: 0.3s; /* Gerakannya halus */
+}

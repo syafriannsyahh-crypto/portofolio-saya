@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head><link rel="icon" type="image/x-icon" href="c:\Users\mastu\OneDrive\Documents\Pictures\Screenshots\Screenshot (9).png">
+<body>
+    <nav>
+        <div class="logo">SYAFRIANSYAH</div>
+        <ul>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#projects">Proyek</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <header id="about">
+        <img src="c:\Users\mastu\OneDrive\Documents\Pictures\Screenshots\Screenshot (9).png" alt="Foto saya" class="profile-pic" style="width:10%; border-radius: 50%;">
+    <h1> <span id="typing-text"></span><span class="cursor">|</span></h1>
+    <p>Seorang pelajar dari MAKN ENDE</p>
+    <script>
+    const textElement = document.getElementById('typing-text');
+    const phrases = ["Halo, saya SYAFRIANSYAH", "Selamat datang di portofolio digital saya."]; // Ganti dengan teksmu
+    let phraseIndex = 0;
+    let characterIndex = 0;
+    let isDeleting = false;
+    let typeSpeed = 100;
+
+    function type() {
+        const currentPhrase = phrases[phraseIndex];
+        
+        if (isDeleting) {
+            // Menghapus karakter
+            textElement.textContent = currentPhrase.substring(0, characterIndex - 1);
+            characterIndex--;
+            typeSpeed = 50; // Kecepatan hapus lebih cepat
+        } else {
+            // Mengetik karakter
+            textElement.textContent = currentPhrase.substring(0, characterIndex + 1);
+            characterIndex++;
+            typeSpeed = 150;
+        }
+
+        // Logika perpindahan frase
+        if (!isDeleting && characterIndex === currentPhrase.length) {
+            isDeleting = true;
+            typeSpeed = 2000; // Jeda saat teks selesai diketik
+        } else if (isDeleting && characterIndex === 0) {
+            isDeleting = false;
+            phraseIndex = (phraseIndex + 1) % phrases.length;
+            typeSpeed = 500;
+        }
+
+        setTimeout(type, typeSpeed);
+    }
+
+    // Jalankan fungsi saat halaman dimuat
+    document.addEventListener('DOMContentLoaded', type);
+</script>
+</header>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">    
+    <section id="projects">
+        <h2>Proyek Pilihan</h2>
+        <div class="grid">
+            <a href="c:\Users\mastu\Downloads\POSTER EID MUBARAK (SYAFRIANSYAH).jpg" class="card-link">
+  <div class="card">
+    <img src="c:\Users\mastu\Downloads\Adobe Photoshop en App Store.jpg" alt="Proyek 1" style="width:50%; border-radius: 5px;">
+    <h3>Proyek 1</h3>
+    <p>Proyek menggunakan aplikasi Adobe Photoshop.</p>
+  </div>
+</a>
+            <a href="detail-proyek2.html" class="card-link">
+  <div class="card">
+    <img src="c:\Users\mastu\Downloads\black ibispaint logo.jpg" alt="Proyek 2" style="width:50%; border-radius: 5px;">
+    <h3>Proyek 2</h3>
+    <p>Proyek menggunakan aplikasi IbisPaint.</p>
+  </div>
+</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+    </footer><footer style="text-align: center; padding: 50px 20px; background: #222; color: #fff; margin-top: 50px; font-family: sans-serif;">
+    <h3 style="margin-bottom: 20px;">Mari Berkolaborasi! Hubungi saya di :</h3>
+    
+    <div class="contact-icons" style="margin-bottom: 30px;">
+        <a href="https://wa.me/6285113511577" target="_blank" style="color: #25D366; font-size: 30px; margin: 0 15px; text-decoration: none;">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://instagram.com/syafriannsh_" target="_blank" style="color: #E1306C; font-size: 30px; margin: 0 15px; text-decoration: none;">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="mailto:syafriannsyah@gmail.com" style="color: #EA4335; font-size: 30px; margin: 0 15px; text-decoration: none;">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <hr style="width: 50px; margin: 20px auto; border: 1px solid #444;">
+    <p style="font-size: 14px; color: #888;">&copy; 2026 SYAFRIANSYAH. Dibuat dengan ❤️ di VS Code.</p>
+</footer>
+</div>
+</body>
+</html>
